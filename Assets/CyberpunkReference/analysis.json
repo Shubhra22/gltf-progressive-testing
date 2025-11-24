@@ -1,0 +1,34 @@
+{
+  "sourceUrl": "https://engine.needle.tools/demos/gltf-progressive/assets/cyberpunk/model.glb",
+  "downloadDate": "2025-11-24T03:56:53.663Z",
+  "baseFile": "model.glb",
+  "extensions": [
+    "KHR_draco_mesh_compression",
+    "KHR_texture_basisu",
+    "KHR_texture_transform",
+    "NEEDLE_progressive"
+  ],
+  "meshes": 1,
+  "textures": 3,
+  "lodFiles": [
+    "mesh_lod_0_584d1886-afb6-5d4d-9c62-cab30b89c8d8.glb",
+    "mesh_lod_1_584d1886-afb6-5d4d-9c62-cab30b89c8d8.glb",
+    "mesh_lod_2_584d1886-afb6-5d4d-9c62-cab30b89c8d8.glb",
+    "mesh_lod_3_584d1886-afb6-5d4d-9c62-cab30b89c8d8.glb",
+    "mesh_lod_4_584d1886-afb6-5d4d-9c62-cab30b89c8d8.glb",
+    "mesh_lod_5_584d1886-afb6-5d4d-9c62-cab30b89c8d8.glb",
+    "image_0_19ae7f04-6a69-5302-abf1-6008f76ba53e.glb",
+    "image_1_19ae7f04-6a69-5302-abf1-6008f76ba53e.glb",
+    "image_2_19ae7f04-6a69-5302-abf1-6008f76ba53e.glb",
+    "image_3_19ae7f04-6a69-5302-abf1-6008f76ba53e.glb",
+    "image_0_e41b520d-eb21-5c7d-8d78-b739e5f94a77.glb",
+    "image_1_e41b520d-eb21-5c7d-8d78-b739e5f94a77.glb",
+    "image_2_e41b520d-eb21-5c7d-8d78-b739e5f94a77.glb",
+    "image_3_e41b520d-eb21-5c7d-8d78-b739e5f94a77.glb",
+    "image_0_05c5aeed-e3b1-5707-80c4-14a6056a6395.glb",
+    "image_1_05c5aeed-e3b1-5707-80c4-14a6056a6395.glb",
+    "image_2_05c5aeed-e3b1-5707-80c4-14a6056a6395.glb",
+    "image_3_05c5aeed-e3b1-5707-80c4-14a6056a6395.glb"
+  ],
+  "totalLods": 18
+}

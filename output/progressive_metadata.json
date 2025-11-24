@@ -1,0 +1,1123 @@
+{
+  "asset": {
+    "generator": "glTF-Transform v4.2.1",
+    "version": "2.0",
+    "extras": {
+      "author": "Watndit (https://sketchfab.com/Watndit)",
+      "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "source": "https://sketchfab.com/3d-models/wooden-sofa-62dbd2a0afb44b21ab43dcc936eb1d65",
+      "title": "Wooden Sofa"
+    }
+  },
+  "accessors": [
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 11730
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 4539
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 4539,
+      "max": [
+        1,
+        5.138088703155518,
+        3.236298084259033
+      ],
+      "min": [
+        -6.485250473022461,
+        -5.138089179992676,
+        -3.236298084259033
+      ]
+    },
+    {
+      "type": "VEC4",
+      "componentType": 5126,
+      "count": 4539
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 4539
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 2136
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 794
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 794,
+      "max": [
+        0.9275936484336853,
+        4.5371809005737305,
+        -3.1938958168029785
+      ],
+      "min": [
+        -6.375974655151367,
+        -4.5371809005737305,
+        -3.4693660736083984
+      ]
+    },
+    {
+      "type": "VEC4",
+      "componentType": 5126,
+      "count": 794
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 794
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 17469
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 3556
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 3556,
+      "max": [
+        1,
+        5.1879048347473145,
+        5.054080009460449
+      ],
+      "min": [
+        -6.047034740447998,
+        -5.187905788421631,
+        -0.2144451141357422
+      ]
+    },
+    {
+      "type": "VEC4",
+      "componentType": 5126,
+      "count": 3556
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 3556
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 10614
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 4029
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 4029,
+      "max": [
+        1.1180000305175781,
+        2.6412177085876465,
+        5.003169059753418
+      ],
+      "min": [
+        -5.996982097625732,
+        -2.6412177085876465,
+        -3.5679471492767334
+      ]
+    },
+    {
+      "type": "VEC4",
+      "componentType": 5126,
+      "count": 4029
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 4029
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 57165
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 10250
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 10250,
+      "max": [
+        1.0000001192092896,
+        5.489910125732422,
+        5.23677396774292
+      ],
+      "min": [
+        -6.201445579528809,
+        -5.514158725738525,
+        -0.17426729202270508
+      ]
+    },
+    {
+      "type": "VEC4",
+      "componentType": 5126,
+      "count": 10250
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 10250
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 10233
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 2961
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 2961,
+      "max": [
+        0.9787896871566772,
+        5.513002872467041,
+        5.229875087738037
+      ],
+      "min": [
+        -6.19903039932251,
+        -5.513523578643799,
+        -0.16431771218776703
+      ]
+    },
+    {
+      "type": "VEC4",
+      "componentType": 5126,
+      "count": 2961
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 2961
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 120430
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 120432,
+      "byteLength": 48883
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 169320,
+      "byteLength": 49023
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 218344,
+      "byteLength": 49421
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 267768,
+      "byteLength": 41341
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 309112,
+      "byteLength": 61467
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 370584,
+      "byteLength": 41328
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 411912,
+      "byteLength": 7598
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 419510,
+      "byteLength": 21475
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 440985,
+      "byteLength": 35523
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 476508,
+      "byteLength": 122546
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 599054,
+      "byteLength": 38257
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ],
+  "textures": [
+    {
+      "source": 0,
+      "sampler": 0,
+      "extensions": {
+        "NEEDLE_progressive": {
+          "guid": "4957e301-a581-48a8-a097-436732323b51",
+          "lods": [
+            {
+              "path": "lods/image_0_4957e301-a581-48a8-a097-436732323b51.glb",
+              "hash": "dfd68710",
+              "width": 2048,
+              "height": 2048
+            },
+            {
+              "path": "lods/image_1_4957e301-a581-48a8-a097-436732323b51.glb",
+              "hash": "e095c31a",
+              "width": 1024,
+              "height": 1024
+            },
+            {
+              "path": "lods/image_2_4957e301-a581-48a8-a097-436732323b51.glb",
+              "hash": "c3756c98",
+              "width": 512,
+              "height": 512
+            },
+            {
+              "path": "lods/image_3_4957e301-a581-48a8-a097-436732323b51.glb",
+              "hash": "5b8ee410",
+              "width": 256,
+              "height": 256
+            }
+          ]
+        }
+      }
+    },
+    {
+      "source": 2,
+      "sampler": 0,
+      "extensions": {
+        "NEEDLE_progressive": {
+          "guid": "db20c56f-a159-4396-a541-0b8d6141af66",
+          "lods": [
+            {
+              "path": "lods/image_0_db20c56f-a159-4396-a541-0b8d6141af66.glb",
+              "hash": "593563a2",
+              "width": 2048,
+              "height": 2048
+            },
+            {
+              "path": "lods/image_1_db20c56f-a159-4396-a541-0b8d6141af66.glb",
+              "hash": "adbbbecd",
+              "width": 1024,
+              "height": 1024
+            },
+            {
+              "path": "lods/image_2_db20c56f-a159-4396-a541-0b8d6141af66.glb",
+              "hash": "a313697b",
+              "width": 512,
+              "height": 512
+            },
+            {
+              "path": "lods/image_3_db20c56f-a159-4396-a541-0b8d6141af66.glb",
+              "hash": "3f51a4cb",
+              "width": 256,
+              "height": 256
+            }
+          ]
+        }
+      }
+    },
+    {
+      "source": 1,
+      "sampler": 0,
+      "extensions": {
+        "NEEDLE_progressive": {
+          "guid": "4715c5d2-e763-4b9d-bb98-060de6141aac",
+          "lods": [
+            {
+              "path": "lods/image_0_4715c5d2-e763-4b9d-bb98-060de6141aac.glb",
+              "hash": "7f49f57c",
+              "width": 2048,
+              "height": 2048
+            },
+            {
+              "path": "lods/image_1_4715c5d2-e763-4b9d-bb98-060de6141aac.glb",
+              "hash": "8410d623",
+              "width": 1024,
+              "height": 1024
+            },
+            {
+              "path": "lods/image_2_4715c5d2-e763-4b9d-bb98-060de6141aac.glb",
+              "hash": "cacd3db1",
+              "width": 512,
+              "height": 512
+            },
+            {
+              "path": "lods/image_3_4715c5d2-e763-4b9d-bb98-060de6141aac.glb",
+              "hash": "ba0072ee",
+              "width": 256,
+              "height": 256
+            }
+          ]
+        }
+      }
+    },
+    {
+      "source": 3,
+      "sampler": 0,
+      "extensions": {
+        "NEEDLE_progressive": {
+          "guid": "0f482362-9e06-415d-be34-eec575b95180",
+          "lods": [
+            {
+              "path": "lods/image_0_0f482362-9e06-415d-be34-eec575b95180.glb",
+              "hash": "bfc58f96",
+              "width": 2048,
+              "height": 2048
+            },
+            {
+              "path": "lods/image_1_0f482362-9e06-415d-be34-eec575b95180.glb",
+              "hash": "e5f24287",
+              "width": 1024,
+              "height": 1024
+            },
+            {
+              "path": "lods/image_2_0f482362-9e06-415d-be34-eec575b95180.glb",
+              "hash": "d2188dc8",
+              "width": 512,
+              "height": 512
+            },
+            {
+              "path": "lods/image_3_0f482362-9e06-415d-be34-eec575b95180.glb",
+              "hash": "f964a32f",
+              "width": 256,
+              "height": 256
+            }
+          ]
+        }
+      }
+    },
+    {
+      "source": 5,
+      "sampler": 0,
+      "extensions": {
+        "NEEDLE_progressive": {
+          "guid": "ade75120-85c1-43b3-8da8-425ea54cdd4b",
+          "lods": [
+            {
+              "path": "lods/image_0_ade75120-85c1-43b3-8da8-425ea54cdd4b.glb",
+              "hash": "b258a107",
+              "width": 2048,
+              "height": 2048
+            },
+            {
+              "path": "lods/image_1_ade75120-85c1-43b3-8da8-425ea54cdd4b.glb",
+              "hash": "c02a427b",
+              "width": 1024,
+              "height": 1024
+            },
+            {
+              "path": "lods/image_2_ade75120-85c1-43b3-8da8-425ea54cdd4b.glb",
+              "hash": "8b9a3ef0",
+              "width": 512,
+              "height": 512
+            },
+            {
+              "path": "lods/image_3_ade75120-85c1-43b3-8da8-425ea54cdd4b.glb",
+              "hash": "c03b862d",
+              "width": 256,
+              "height": 256
+            }
+          ]
+        }
+      }
+    },
+    {
+      "source": 4,
+      "sampler": 0,
+      "extensions": {
+        "NEEDLE_progressive": {
+          "guid": "35a64600-df4d-4482-b545-3655ada062d5",
+          "lods": [
+            {
+              "path": "lods/image_0_35a64600-df4d-4482-b545-3655ada062d5.glb",
+              "hash": "07764f2c",
+              "width": 2048,
+              "height": 2048
+            },
+            {
+              "path": "lods/image_1_35a64600-df4d-4482-b545-3655ada062d5.glb",
+              "hash": "9c3b8cd8",
+              "width": 1024,
+              "height": 1024
+            },
+            {
+              "path": "lods/image_2_35a64600-df4d-4482-b545-3655ada062d5.glb",
+              "hash": "4651d0be",
+              "width": 512,
+              "height": 512
+            },
+            {
+              "path": "lods/image_3_35a64600-df4d-4482-b545-3655ada062d5.glb",
+              "hash": "6b31a52f",
+              "width": 256,
+              "height": 256
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "images": [
+    {
+      "mimeType": "image/png",
+      "bufferView": 0
+    },
+    {
+      "mimeType": "image/png",
+      "bufferView": 1
+    },
+    {
+      "mimeType": "image/png",
+      "bufferView": 2
+    },
+    {
+      "mimeType": "image/png",
+      "bufferView": 3
+    },
+    {
+      "mimeType": "image/png",
+      "bufferView": 4
+    },
+    {
+      "mimeType": "image/png",
+      "bufferView": 5
+    }
+  ],
+  "buffers": [
+    {
+      "byteLength": 637311
+    }
+  ],
+  "materials": [
+    {
+      "name": "rest",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "baseColorTexture": {
+          "index": 0
+        },
+        "metallicRoughnessTexture": {
+          "index": 2
+        }
+      },
+      "normalTexture": {
+        "index": 1
+      }
+    },
+    {
+      "name": "leder_oben",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "baseColorTexture": {
+          "index": 3
+        },
+        "metallicRoughnessTexture": {
+          "index": 5
+        }
+      },
+      "normalTexture": {
+        "index": 4
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "Cube_rest_0",
+      "primitives": [
+        {
+          "attributes": {
+            "NORMAL": 1,
+            "POSITION": 2,
+            "TANGENT": 3,
+            "TEXCOORD_0": 4
+          },
+          "mode": 4,
+          "material": 0,
+          "indices": 0,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 6,
+              "attributes": {
+                "NORMAL": 0,
+                "POSITION": 1,
+                "TANGENT": 2,
+                "TEXCOORD_0": 3
+              }
+            }
+          }
+        }
+      ],
+      "extensions": {
+        "NEEDLE_progressive": {
+          "guid": "8e97e4d8-7343-4004-81cb-b767d0213423",
+          "lods": [
+            {
+              "path": "lods/mesh_lod_0_8e97e4d8-7343-4004-81cb-b767d0213423.glb",
+              "hash": "67806454",
+              "density": 0.947136563876652,
+              "vertexCount": 5160,
+              "indexCount": 16344
+            },
+            {
+              "path": "lods/mesh_lod_1_8e97e4d8-7343-4004-81cb-b767d0213423.glb",
+              "hash": "53fcab02",
+              "density": 1.0207161125319693,
+              "vertexCount": 3991,
+              "indexCount": 11730
+            },
+            {
+              "path": "lods/mesh_lod_2_8e97e4d8-7343-4004-81cb-b767d0213423.glb",
+              "hash": "556b9b74",
+              "density": 1.0207161125319693,
+              "vertexCount": 3991,
+              "indexCount": 11730
+            },
+            {
+              "path": "lods/mesh_lod_3_8e97e4d8-7343-4004-81cb-b767d0213423.glb",
+              "hash": "135d5138",
+              "density": 1.0207161125319693,
+              "vertexCount": 3991,
+              "indexCount": 11730
+            }
+          ],
+          "density": 0.947136563876652
+        }
+      }
+    },
+    {
+      "name": "Cube.001_rest_0",
+      "primitives": [
+        {
+          "attributes": {
+            "NORMAL": 6,
+            "POSITION": 7,
+            "TANGENT": 8,
+            "TEXCOORD_0": 9
+          },
+          "mode": 4,
+          "material": 0,
+          "indices": 5,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 7,
+              "attributes": {
+                "NORMAL": 0,
+                "POSITION": 1,
+                "TANGENT": 2,
+                "TEXCOORD_0": 3
+              }
+            }
+          }
+        }
+      ],
+      "extensions": {
+        "NEEDLE_progressive": {
+          "guid": "7c843d3f-0337-492a-a56e-de3334a10622",
+          "lods": [
+            {
+              "path": "lods/mesh_lod_0_7c843d3f-0337-492a-a56e-de3334a10622.glb",
+              "hash": "67806454",
+              "density": 0.9639830508474576,
+              "vertexCount": 910,
+              "indexCount": 2832
+            },
+            {
+              "path": "lods/mesh_lod_1_7c843d3f-0337-492a-a56e-de3334a10622.glb",
+              "hash": "53fcab02",
+              "density": 1.0702247191011236,
+              "vertexCount": 762,
+              "indexCount": 2136
+            },
+            {
+              "path": "lods/mesh_lod_2_7c843d3f-0337-492a-a56e-de3334a10622.glb",
+              "hash": "556b9b74",
+              "density": 1.0702247191011236,
+              "vertexCount": 762,
+              "indexCount": 2136
+            },
+            {
+              "path": "lods/mesh_lod_3_7c843d3f-0337-492a-a56e-de3334a10622.glb",
+              "hash": "135d5138",
+              "density": 1.0702247191011236,
+              "vertexCount": 762,
+              "indexCount": 2136
+            }
+          ],
+          "density": 0.9639830508474576
+        }
+      }
+    },
+    {
+      "name": "Cube.002_rest_0",
+      "primitives": [
+        {
+          "attributes": {
+            "NORMAL": 11,
+            "POSITION": 12,
+            "TANGENT": 13,
+            "TEXCOORD_0": 14
+          },
+          "mode": 4,
+          "material": 0,
+          "indices": 10,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 8,
+              "attributes": {
+                "NORMAL": 0,
+                "POSITION": 1,
+                "TANGENT": 2,
+                "TEXCOORD_0": 3
+              }
+            }
+          }
+        }
+      ],
+      "extensions": {
+        "NEEDLE_progressive": {
+          "guid": "0dd41a4a-c48d-43c5-af98-f8c81c42e0ef",
+          "lods": [
+            {
+              "path": "lods/mesh_lod_0_0dd41a4a-c48d-43c5-af98-f8c81c42e0ef.glb",
+              "hash": "67806454",
+              "density": 0.5427055429631156,
+              "vertexCount": 21070,
+              "indexCount": 116472
+            },
+            {
+              "path": "lods/mesh_lod_1_0dd41a4a-c48d-43c5-af98-f8c81c42e0ef.glb",
+              "hash": "53fcab02",
+              "density": 0.5623100303951368,
+              "vertexCount": 10915,
+              "indexCount": 58233
+            },
+            {
+              "path": "lods/mesh_lod_2_0dd41a4a-c48d-43c5-af98-f8c81c42e0ef.glb",
+              "hash": "556b9b74",
+              "density": 0.5843807953842983,
+              "vertexCount": 5672,
+              "indexCount": 29118
+            },
+            {
+              "path": "lods/mesh_lod_3_0dd41a4a-c48d-43c5-af98-f8c81c42e0ef.glb",
+              "hash": "135d5138",
+              "density": 0.61068177915164,
+              "vertexCount": 3556,
+              "indexCount": 17469
+            }
+          ],
+          "density": 0.5427055429631156
+        }
+      }
+    },
+    {
+      "name": "Cube.003_rest_0",
+      "primitives": [
+        {
+          "attributes": {
+            "NORMAL": 16,
+            "POSITION": 17,
+            "TANGENT": 18,
+            "TEXCOORD_0": 19
+          },
+          "mode": 4,
+          "material": 0,
+          "indices": 15,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 9,
+              "attributes": {
+                "NORMAL": 0,
+                "POSITION": 1,
+                "TANGENT": 2,
+                "TEXCOORD_0": 3
+              }
+            }
+          }
+        }
+      ],
+      "extensions": {
+        "NEEDLE_progressive": {
+          "guid": "8b965da7-24ab-407c-8392-289f21f29f18",
+          "lods": [
+            {
+              "path": "lods/mesh_lod_0_8b965da7-24ab-407c-8392-289f21f29f18.glb",
+              "hash": "67806454",
+              "density": 0.9292808899483512,
+              "vertexCount": 4678,
+              "indexCount": 15102
+            },
+            {
+              "path": "lods/mesh_lod_1_8b965da7-24ab-407c-8392-289f21f29f18.glb",
+              "hash": "53fcab02",
+              "density": 1.0098981900452488,
+              "vertexCount": 3571,
+              "indexCount": 10608
+            },
+            {
+              "path": "lods/mesh_lod_2_8b965da7-24ab-407c-8392-289f21f29f18.glb",
+              "hash": "556b9b74",
+              "density": 1.0096099491237989,
+              "vertexCount": 3572,
+              "indexCount": 10614
+            },
+            {
+              "path": "lods/mesh_lod_3_8b965da7-24ab-407c-8392-289f21f29f18.glb",
+              "hash": "135d5138",
+              "density": 1.0096099491237989,
+              "vertexCount": 3572,
+              "indexCount": 10614
+            }
+          ],
+          "density": 0.9292808899483512
+        }
+      }
+    },
+    {
+      "name": "Cube.004_leder oben_0",
+      "primitives": [
+        {
+          "attributes": {
+            "NORMAL": 21,
+            "POSITION": 22,
+            "TANGENT": 23,
+            "TEXCOORD_0": 24
+          },
+          "mode": 4,
+          "material": 1,
+          "indices": 20,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 10,
+              "attributes": {
+                "NORMAL": 0,
+                "POSITION": 1,
+                "TANGENT": 2,
+                "TEXCOORD_0": 3
+              }
+            }
+          }
+        }
+      ],
+      "extensions": {
+        "NEEDLE_progressive": {
+          "guid": "de347494-fee5-4e18-b239-e0c1f5bb2105",
+          "lods": [
+            {
+              "path": "lods/mesh_lod_0_de347494-fee5-4e18-b239-e0c1f5bb2105.glb",
+              "hash": "67806454",
+              "density": 0.5158294107460525,
+              "vertexCount": 65532,
+              "indexCount": 381126
+            },
+            {
+              "path": "lods/mesh_lod_1_de347494-fee5-4e18-b239-e0c1f5bb2105.glb",
+              "hash": "53fcab02",
+              "density": 0.5171284634760706,
+              "vertexCount": 32848,
+              "indexCount": 190560
+            },
+            {
+              "path": "lods/mesh_lod_2_de347494-fee5-4e18-b239-e0c1f5bb2105.glb",
+              "hash": "556b9b74",
+              "density": 0.5259611448723197,
+              "vertexCount": 16704,
+              "indexCount": 95277
+            },
+            {
+              "path": "lods/mesh_lod_3_de347494-fee5-4e18-b239-e0c1f5bb2105.glb",
+              "hash": "135d5138",
+              "density": 0.537864077669903,
+              "vertexCount": 10249,
+              "indexCount": 57165
+            }
+          ],
+          "density": 0.5158294107460525
+        }
+      }
+    },
+    {
+      "name": "Cube.004_leder oben_0",
+      "primitives": [
+        {
+          "attributes": {
+            "NORMAL": 26,
+            "POSITION": 27,
+            "TANGENT": 28,
+            "TEXCOORD_0": 29
+          },
+          "mode": 4,
+          "material": 1,
+          "indices": 25,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 11,
+              "attributes": {
+                "NORMAL": 0,
+                "POSITION": 1,
+                "TANGENT": 2,
+                "TEXCOORD_0": 3
+              }
+            }
+          }
+        }
+      ],
+      "extensions": {
+        "NEEDLE_progressive": {
+          "guid": "7a2e7696-52b5-4a27-b890-ed67f647c302",
+          "lods": [
+            {
+              "path": "lods/mesh_lod_0_7a2e7696-52b5-4a27-b890-ed67f647c302.glb",
+              "hash": "67806454",
+              "density": 0.5938901098901099,
+              "vertexCount": 13511,
+              "indexCount": 68250
+            },
+            {
+              "path": "lods/mesh_lod_1_7a2e7696-52b5-4a27-b890-ed67f647c302.glb",
+              "hash": "53fcab02",
+              "density": 0.6422542641111306,
+              "vertexCount": 7305,
+              "indexCount": 34122
+            },
+            {
+              "path": "lods/mesh_lod_2_7a2e7696-52b5-4a27-b890-ed67f647c302.glb",
+              "hash": "556b9b74",
+              "density": 0.7386563489271896,
+              "vertexCount": 4200,
+              "indexCount": 17058
+            },
+            {
+              "path": "lods/mesh_lod_3_7a2e7696-52b5-4a27-b890-ed67f647c302.glb",
+              "hash": "135d5138",
+              "density": 0.8677807094693638,
+              "vertexCount": 2960,
+              "indexCount": 10233
+            }
+          ],
+          "density": 0.5938901098901099
+        }
+      }
+    }
+  ],
+  "nodes": [
+    {
+      "name": "Sketchfab_model",
+      "rotation": [
+        -0.7071067811865475,
+        0,
+        0,
+        0.7071067811865476
+      ],
+      "scale": [
+        0.7483449578285217,
+        0.7483449578285217,
+        0.7483449578285217
+      ],
+      "children": [
+        1
+      ]
+    },
+    {
+      "name": "sessel.fbx",
+      "rotation": [
+        0.7071067811865475,
+        0,
+        0,
+        0.7071067811865476
+      ],
+      "scale": [
+        0.009999999776482582,
+        0.009999999776482582,
+        0.009999999776482582
+      ],
+      "children": [
+        2
+      ]
+    },
+    {
+      "name": "RootNode",
+      "children": [
+        3,
+        5,
+        7,
+        9,
+        11
+      ]
+    },
+    {
+      "name": "Cube",
+      "rotation": [
+        -0.7071068387877038,
+        0,
+        0,
+        0.7071067235853866
+      ],
+      "scale": [
+        15.504974365234375,
+        15.504974365234377,
+        15.504974365234377
+      ],
+      "children": [
+        4
+      ]
+    },
+    {
+      "name": "Cube_rest_0",
+      "mesh": 0
+    },
+    {
+      "name": "Cube.001",
+      "rotation": [
+        -0.7071068387877038,
+        0,
+        0,
+        0.7071067235853866
+      ],
+      "scale": [
+        15.504974365234375,
+        15.504974365234377,
+        15.504974365234377
+      ],
+      "children": [
+        6
+      ]
+    },
+    {
+      "name": "Cube.001_rest_0",
+      "mesh": 1
+    },
+    {
+      "name": "Cube.002",
+      "rotation": [
+        -0.7071068387877038,
+        0,
+        0,
+        0.7071067235853866
+      ],
+      "scale": [
+        15.504974365234375,
+        15.504974365234377,
+        15.504974365234377
+      ],
+      "children": [
+        8
+      ]
+    },
+    {
+      "name": "Cube.002_rest_0",
+      "mesh": 2
+    },
+    {
+      "name": "Cube.003",
+      "rotation": [
+        -0.7071068387877038,
+        0,
+        0,
+        0.7071067235853866
+      ],
+      "scale": [
+        15.504974365234375,
+        15.504974365234377,
+        15.504974365234377
+      ],
+      "children": [
+        10
+      ]
+    },
+    {
+      "name": "Cube.003_rest_0",
+      "mesh": 3
+    },
+    {
+      "name": "Cube.004",
+      "rotation": [
+        -0.7071068387877038,
+        0,
+        0,
+        0.7071067235853866
+      ],
+      "scale": [
+        15.504974365234375,
+        15.504974365234377,
+        15.504974365234377
+      ],
+      "children": [
+        12,
+        13
+      ]
+    },
+    {
+      "name": "Cube.004_leder oben_0",
+      "mesh": 4
+    },
+    {
+      "name": "Cube.004_leder oben_0",
+      "mesh": 5
+    }
+  ],
+  "scenes": [
+    {
+      "name": "Sketchfab_Scene",
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "scene": 0,
+  "extensionsUsed": [
+    "KHR_draco_mesh_compression",
+    "NEEDLE_progressive"
+  ],
+  "extensionsRequired": [
+    "KHR_draco_mesh_compression"
+  ]
+}

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyberpunk Reference - Progressive Loading</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #1a1a1a;
+            color: white;
+        }
+        #info {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            background: rgba(0,0,0,0.9);
+            padding: 15px;
+            border-radius: 5px;
+            font-size: 12px;
+            z-index: 100;
+            max-width: 350px;
+        }
+        #info h3 {
+            margin: 0 0 10px 0;
+            color: #55aaff;
+        }
+        #console {
+            max-height: 300px;
+            overflow-y: auto;
+            margin-top: 10px;
+            font-family: monospace;
+            font-size: 10px;
+            background: rgba(0,0,0,0.5);
+            padding: 5px;
+            border-radius: 3px;
+        }
+        .log { color: #aaa; }
+        .error { color: #ff5555; }
+        .success { color: #55ff55; }
+        .fetch { color: #55aaff; }
+        model-viewer {
+            width: 100vw;
+            height: 100vh;
+        }
+        .stats {
+            margin-top: 10px;
+            padding-top: 10px;
+            border-top: 1px solid #333;
+        }
+    </style>
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://unpkg.com/three/build/three.module.js",
+                "three/": "https://unpkg.com/three/"
+            }
+        }
+    </script>
+    <script type="module" src="https://www.unpkg.com/@needle-tools/gltf-progressive"></script>
+    <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.4.0/model-viewer.min.js"></script>
+</head>
+<body>
+    <div id="info">
+        <h3>🤖 Cyberpunk Reference Model</h3>
+        <p id="status">Initializing...</p>
+        <div class="stats">
+            <div>Files loaded: <span id="fileCount">0</span></div>
+            <div>Total data: <span id="totalData">0</span> KB</div>
+        </div>
+        <div id="console"></div>
+    </div>
+
+    <model-viewer 
+        src="../Assets/CyberpunkReference/model.glb" 
+        camera-controls 
+        auto-rotate
+        shadow-intensity="1"
+        exposure="1"
+        rotation-per-second="60deg">
+    </model-viewer>
+    
+    <script type="module">
+        const modelViewer = document.querySelector('model-viewer');
+        const status = document.getElementById('status');
+        const consoleDiv = document.getElementById('console');
+        const fileCountEl = document.getElementById('fileCount');
+        const totalDataEl = document.getElementById('totalData');
+        
+        let fileCount = 0;
+        let totalBytes = 0;
+        
+        function log(message, type = 'log') {
+            const entry = document.createElement('div');
+            entry.className = type;
+            const time = new Date().toLocaleTimeString();
+            entry.textContent = `${time}: ${message}`;
+            consoleDiv.appendChild(entry);
+            consoleDiv.scrollTop = consoleDiv.scrollHeight;
+            console.log(message);
+        }
+        
+        // Intercept fetch to track all network requests
+        const originalFetch = window.fetch;
+        window.fetch = function(...args) {
+            const url = args[0];
+            if (typeof url === 'string' && url.includes('.glb')) {
+                const fileName = url.split('/').pop();
+                log(`Fetching: ${fileName}`, 'fetch');
+                
+                return originalFetch.apply(this, args).then(response => {
+                    const clonedResponse = response.clone();
+                    clonedResponse.blob().then(blob => {
+                        fileCount++;
+                        totalBytes += blob.size;
+                        fileCountEl.textContent = fileCount;
+                        totalDataEl.textContent = (totalBytes / 1024).toFixed(2);
+                        log(`✓ Loaded: ${fileName} (${(blob.size / 1024).toFixed(2)} KB)`, 'success');
+                    });
+                    return response;
+                });
+            }
+            return originalFetch.apply(this, args);
+        };
+        
+        modelViewer.addEventListener('load', () => {
+            status.textContent = '✅ Model loaded!';
+            log('Model fully loaded and rendered', 'success');
+        });
+        
+        modelViewer.addEventListener('progress', (event) => {
+            const progress = event.detail.totalProgress * 100;
+            status.textContent = `Loading: ${progress.toFixed(0)}%`;
+        });
+        
+        modelViewer.addEventListener('error', (event) => {
+            status.textContent = '❌ Error loading model';
+            log(`Error: ${JSON.stringify(event.detail)}`, 'error');
+            console.error(event);
+        });
+        
+        log('Viewer initialized - watching for network requests...', 'log');
+    </script>
+</body>
+</html>
